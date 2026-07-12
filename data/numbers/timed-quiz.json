@@ -1,0 +1,157 @@
+[
+  {
+    "id": "tq-001",
+    "type": "timedWrapper",
+    "seconds": 10,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "ما هو هذا الرقم؟",
+      "context": "پازدە",
+      "options": [
+        { "id": "a", "label": "5" },
+        { "id": "b", "label": "15" },
+        { "id": "c", "label": "50" },
+        { "id": "d", "label": "9" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "'پازدە' تعني خمسة عشر (15)."
+    }
+  },
+  {
+    "id": "tq-002",
+    "type": "timedWrapper",
+    "seconds": 10,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "أي كلمة تعني 'سبعون'؟",
+      "options": [
+        { "id": "a", "label": "حەفتا" },
+        { "id": "b", "label": "حەوت" },
+        { "id": "c", "label": "هەشتا" },
+        { "id": "d", "label": "نەوەد" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "'حەفتا' تعني سبعون (70)."
+    }
+  },
+  {
+    "id": "tq-003",
+    "type": "timedWrapper",
+    "seconds": 12,
+    "inner": {
+      "type": "textInputExercise",
+      "prompt": "اكتب هذا الرقم كرقم:",
+      "context": "چل و سێ",
+      "acceptableAnswers": ["43"],
+      "explanation": "چل تعني 40، وسێ تعني 3، فيكون الناتج 43."
+    }
+  },
+  {
+    "id": "tq-004",
+    "type": "timedWrapper",
+    "seconds": 12,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "ما هو ناتج 'بیست' + 'پێنج' (20 + 5) بالكردية؟",
+      "options": [
+        { "id": "a", "label": "بیست و پێنج" },
+        { "id": "b", "label": "پێنج و بیست" },
+        { "id": "c", "label": "بیست و پازدە" },
+        { "id": "d", "label": "پەنجا" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "تُذكر كلمة العشرات أولاً، ثم 'و'، ثم كلمة الآحاد: بیست و پێنج = 25."
+    }
+  },
+  {
+    "id": "tq-005",
+    "type": "timedWrapper",
+    "seconds": 10,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "أي كلمة تعني 'مئة'؟",
+      "options": [
+        { "id": "a", "label": "سەد" },
+        { "id": "b", "label": "هەزار" },
+        { "id": "c", "label": "دە" },
+        { "id": "d", "label": "ملیۆن" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "'سەد' تعني مئة (100)."
+    }
+  },
+  {
+    "id": "tq-006",
+    "type": "timedWrapper",
+    "seconds": 15,
+    "inner": {
+      "type": "textInputExercise",
+      "prompt": "اكتب هذا الرقم كرقم:",
+      "context": "دووسەد و پەنجا",
+      "acceptableAnswers": ["250"],
+      "explanation": "دووسەد تعني 200، وپەنجا تعني 50، فيكون الناتج 250."
+    }
+  },
+  {
+    "id": "tq-007",
+    "type": "timedWrapper",
+    "seconds": 10,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "ما هو هذا الرقم؟",
+      "context": "نۆزدە",
+      "options": [
+        { "id": "a", "label": "9" },
+        { "id": "b", "label": "90" },
+        { "id": "c", "label": "19" },
+        { "id": "d", "label": "29" }
+      ],
+      "correctOptionId": "c",
+      "explanation": "'نۆزدە' تعني تسعة عشر (19)."
+    }
+  },
+  {
+    "id": "tq-008",
+    "type": "timedWrapper",
+    "seconds": 12,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "أي كلمة تعني 'ألف'؟",
+      "options": [
+        { "id": "a", "label": "سەد" },
+        { "id": "b", "label": "هەزار" },
+        { "id": "c", "label": "ملیۆن" },
+        { "id": "d", "label": "ملیار" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "'هەزار' تعني ألف (1000)."
+    }
+  },
+  {
+    "id": "tq-009",
+    "type": "timedWrapper",
+    "seconds": 15,
+    "inner": {
+      "type": "textInputExercise",
+      "prompt": "اكتب هذا الرقم بالكردية:",
+      "context": "62",
+      "acceptableAnswers": ["شەست و دوو"],
+      "explanation": "شەست تعني 60، ودوو تعني 2، فيكون الناتج شەست و دوو أي 62."
+    }
+  },
+  {
+    "id": "tq-010",
+    "type": "timedWrapper",
+    "seconds": 10,
+    "inner": {
+      "type": "choiceExercise",
+      "prompt": "أيهما أكبر: 'سەد' أم 'هەزار'؟",
+      "options": [
+        { "id": "a", "label": "سەد" },
+        { "id": "b", "label": "هەزار" }
+      ],
+      "correctOptionId": "b",
+      "explanation": "'هەزار' (1000) أكبر من 'سەد' (100)."
+    }
+  }
+]

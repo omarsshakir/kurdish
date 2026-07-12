@@ -1,0 +1,85 @@
+.grid#listening-list,
+#listening-list.grid {
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  max-width: 64rem;
+}
+
+.listening-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.listening-card-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.listening-card-text h3 {
+  font-size: var(--text-md);
+}
+
+/* Dialogue/story transcripts contain literal \n between turns — clamped to
+   one line here so the preview card stays a consistent height regardless of
+   content type; the full transcript is shown inside the actual exercise. */
+.listening-card-text .hint {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.listening-shell {
+  display: flex;
+  flex-direction: column;
+}
+
+.listening-shell .audio-controls {
+  background: linear-gradient(155deg,
+    color-mix(in srgb, var(--accent) 10%, var(--bg-subtle)),
+    var(--bg-subtle));
+  border: 1px solid color-mix(in srgb, var(--accent) 14%, transparent);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3);
+  gap: var(--space-2);
+}
+
+.listening-shell .play-btn {
+  height: 2.25rem;
+  background: var(--accent);
+  color: var(--accent-text);
+  border-color: transparent;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.listening-shell .play-btn span {
+  font-weight: 600;
+  font-size: var(--text-sm);
+}
+
+.listening-shell .play-btn:hover {
+  color: var(--accent-text);
+  transform: scale(1.04);
+}
+
+.listening-shell .playback-speeds {
+  padding: 0.1875rem;
+  background: var(--bg-elevated);
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+}
+
+.listening-shell .speed-btn {
+  border: none;
+  border-radius: var(--radius-full);
+}
+
+.listening-shell .speed-btn.is-active {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.listening-shell .reveal-controls {
+  display: flex;
+  gap: var(--space-1);
+  margin-inline-start: auto;
+}

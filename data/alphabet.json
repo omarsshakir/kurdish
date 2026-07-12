@@ -1,0 +1,410 @@
+[
+  {
+    "id": "hemze", "order": 1, "letter": "ئ", "name": "hemze",
+    "forms": { "isolated": "ئ", "initial": null, "medial": null, "final": "ـئ" },
+    "pronunciation": "وقفة حنجرية خفيفة، تشبه صوت الهمزة في العربية.",
+    "ipa": "/ʔ/", "arabicEquivalent": "ء (hamza)",
+    "similarLetters": ["ا", "ع"],
+    "examples": [
+      { "kurdish": "ئاسمان", "english": "sky", "arabic": "سماء", "pronunciation": "asman" },
+      { "kurdish": "ئێمه", "english": "we", "arabic": "نحن", "pronunciation": "ême" }
+    ],
+    "writingNotes": "تُستخدم كـ\"كرسي\" يحمل حركة في بداية الكلمة، ولا تتصل بالحرف الذي يليها."
+  },
+  {
+    "id": "elif", "order": 2, "letter": "ا", "name": "elif",
+    "forms": { "isolated": "ا", "initial": null, "medial": null, "final": "ـا" },
+    "pronunciation": "ألف مدّية طويلة، كصوت الألف في العربية.",
+    "ipa": "/aː/", "arabicEquivalent": "ا",
+    "similarLetters": ["ئ"],
+    "examples": [
+      { "kurdish": "دار", "english": "tree", "arabic": "شجرة", "pronunciation": "dar" },
+      { "kurdish": "ژیان", "english": "life", "arabic": "حياة", "pronunciation": "jiyan" }
+    ],
+    "writingNotes": "لا تتصل أبدًا بالحرف الذي يليها، لذا ابحث دومًا عن الحرف التالي كبداية لمجموعة كتابية جديدة."
+  },
+  {
+    "id": "be", "order": 3, "letter": "ب", "name": "be",
+    "forms": { "isolated": "ب", "initial": "بـ", "medial": "ـبـ", "final": "ـب" },
+    "pronunciation": "صوت الباء، تمامًا كما في العربية.",
+    "ipa": "/b/", "arabicEquivalent": "ب",
+    "similarLetters": ["پ", "ت", "ن"],
+    "examples": [
+      { "kurdish": "باران", "english": "rain", "arabic": "مطر", "pronunciation": "baran" },
+      { "kurdish": "کتێب", "english": "book", "arabic": "كتاب", "pronunciation": "kitêb" }
+    ],
+    "writingNotes": "تتميّز عن پ و ت و ن فقط بعدد النقاط وموضعها."
+  },
+  {
+    "id": "pe", "order": 4, "letter": "پ", "name": "pe",
+    "forms": { "isolated": "پ", "initial": "پـ", "medial": "ـپـ", "final": "ـپ" },
+    "pronunciation": "صوت الباء نفسه لكن بدون جهر (بدون اهتزاز الحبال الصوتية)، أقرب لصوت الـp الإنجليزية، ولا وجود له في العربية الفصحى.",
+    "ipa": "/p/", "arabicEquivalent": "غير موجود في العربية — يشترك في شكله الأساسي مع ب، ويُميَّز عنه بثلاث نقاط",
+    "similarLetters": ["ب", "ت", "ن"],
+    "examples": [
+      { "kurdish": "پیاو", "english": "man", "arabic": "رجل", "pronunciation": "piyaw" },
+      { "kurdish": "پارک", "english": "park", "arabic": "حديقة", "pronunciation": "park" }
+    ],
+    "writingNotes": "إضافة كردية/فارسية إلى الأبجدية المشتقة من العربية، ولا وجود لهذا الصوت في العربية الفصحى."
+  },
+  {
+    "id": "te", "order": 5, "letter": "ت", "name": "te",
+    "forms": { "isolated": "ت", "initial": "تـ", "medial": "ـتـ", "final": "ـت" },
+    "pronunciation": "صوت التاء، كما في العربية.",
+    "ipa": "/t/", "arabicEquivalent": "ت",
+    "similarLetters": ["ب", "پ", "ن"],
+    "examples": [
+      { "kurdish": "تۆ", "english": "you", "arabic": "أنت", "pronunciation": "to" },
+      { "kurdish": "تەمەن", "english": "age", "arabic": "عمر", "pronunciation": "temen" }
+    ],
+    "writingNotes": "توضع نقطتان فوق الحرف لا تحته، بخلاف ب و پ."
+  },
+  {
+    "id": "cim", "order": 6, "letter": "ج", "name": "cim",
+    "forms": { "isolated": "ج", "initial": "جـ", "medial": "ـجـ", "final": "ـج" },
+    "pronunciation": "صوت الجيم، كما في العربية الفصحى.",
+    "ipa": "/d͡ʒ/", "arabicEquivalent": "ج",
+    "similarLetters": ["چ", "ح", "خ"],
+    "examples": [
+      { "kurdish": "جوان", "english": "beautiful", "arabic": "جميل", "pronunciation": "cwan" },
+      { "kurdish": "جل", "english": "clothes", "arabic": "ملابس", "pronunciation": "cil" }
+    ],
+    "writingNotes": "يشترك في شكله الأساسي (الحوض) مع چ و ح و خ، والنقطة وحدها تميّزه عنها."
+  },
+  {
+    "id": "che", "order": 7, "letter": "چ", "name": "çe",
+    "forms": { "isolated": "چ", "initial": "چـ", "medial": "ـچـ", "final": "ـچ" },
+    "pronunciation": "صوت لا وجود له في العربية، أقرب لصوت \"تش\" الذي نسمعه في كلمات دخيلة مثل \"تشيك\"، ويُنطق دفعة واحدة كصوت واحد.",
+    "ipa": "/t͡ʃ/", "arabicEquivalent": "غير موجود في العربية — يشترك في شكله الأساسي مع ج، ويُميَّز عنه بثلاث نقاط",
+    "similarLetters": ["ج", "ح", "خ"],
+    "examples": [
+      { "kurdish": "چاو", "english": "eye", "arabic": "عين", "pronunciation": "çaw" },
+      { "kurdish": "چای", "english": "tea", "arabic": "شاي", "pronunciation": "çay" }
+    ],
+    "writingNotes": "إضافة كردية/فارسية، وهو حرف شائع جدًا يظهر في مفردات الحياة اليومية."
+  },
+  {
+    "id": "hh", "order": 8, "letter": "ح", "name": "hê",
+    "forms": { "isolated": "ح", "initial": "حـ", "medial": "ـحـ", "final": "ـح" },
+    "pronunciation": "صوت الحاء العربية نفسه، يخرج من عمق الحلق، ويظهر غالبًا في الكلمات المستعارة من العربية.",
+    "ipa": "/ħ/", "arabicEquivalent": "ح",
+    "similarLetters": ["ج", "چ", "خ"],
+    "examples": [
+      { "kurdish": "حەفتە", "english": "week", "arabic": "أسبوع", "pronunciation": "hefte" },
+      { "kurdish": "حەز", "english": "desire/liking", "arabic": "رغبة", "pronunciation": "hez" }
+    ],
+    "writingNotes": "بلا نقطة، وهو الشكل الأساسي غير المنقوط من عائلة حرف ج."
+  },
+  {
+    "id": "xe", "order": 9, "letter": "خ", "name": "xê",
+    "forms": { "isolated": "خ", "initial": "خـ", "medial": "ـخـ", "final": "ـخ" },
+    "pronunciation": "صوت الخاء، كما في العربية تمامًا.",
+    "ipa": "/x/", "arabicEquivalent": "خ",
+    "similarLetters": ["ج", "چ", "ح"],
+    "examples": [
+      { "kurdish": "خانوو", "english": "house", "arabic": "منزل", "pronunciation": "xanû" },
+      { "kurdish": "خۆشحاڵ", "english": "happy", "arabic": "سعيد", "pronunciation": "xoşhał" }
+    ],
+    "writingNotes": "نقطة واحدة فوق الشكل الأساسي نفسه المشترك بين ج و چ و ح."
+  },
+  {
+    "id": "dal", "order": 10, "letter": "د", "name": "dal",
+    "forms": { "isolated": "د", "initial": null, "medial": null, "final": "ـد" },
+    "pronunciation": "صوت الدال، كما في العربية.",
+    "ipa": "/d/", "arabicEquivalent": "د",
+    "similarLetters": ["ر", "ڕ"],
+    "examples": [
+      { "kurdish": "دەست", "english": "hand", "arabic": "يد", "pronunciation": "dest" },
+      { "kurdish": "دەرگا", "english": "door", "arabic": "باب", "pronunciation": "dergya" }
+    ],
+    "writingNotes": "لا تتصل بالحرف الذي يليها."
+  },
+  {
+    "id": "re", "order": 11, "letter": "ر", "name": "re",
+    "forms": { "isolated": "ر", "initial": null, "medial": null, "final": "ـر" },
+    "pronunciation": "راء خفيفة ملفوظة بلمسة واحدة سريعة، أخف من الراء المكررة/المشددة.",
+    "ipa": "/ɾ/", "arabicEquivalent": "ر",
+    "similarLetters": ["ڕ", "ز", "ژ"],
+    "examples": [
+      { "kurdish": "رۆژ", "english": "day", "arabic": "يوم", "pronunciation": "roj" },
+      { "kurdish": "سەرما", "english": "cold (weather)", "arabic": "برد", "pronunciation": "serma" }
+    ],
+    "writingNotes": "لا تتصل بالحرف الذي يليها، وتقابلها الراء المشددة الأقوى ڕ."
+  },
+  {
+    "id": "rr", "order": 12, "letter": "ڕ", "name": "rr",
+    "forms": { "isolated": "ڕ", "initial": null, "medial": null, "final": "ـڕ" },
+    "pronunciation": "راء قوية مكررة (مرقرقة)، أقرب إلى الراء المشدّدة أو المفخّمة.",
+    "ipa": "/r/", "arabicEquivalent": "غير موجود في العربية — حرف كردي خاص مبني على ر",
+    "similarLetters": ["ر", "ز", "ژ"],
+    "examples": [
+      { "kurdish": "ڕێگا", "english": "road / way", "arabic": "طريق", "pronunciation": "rêga" },
+      { "kurdish": "کوردستان", "english": "Kurdistan", "arabic": "كردستان", "pronunciation": "kurdistan" }
+    ],
+    "writingNotes": "تُكتب مثل ر مع شرطة إضافية صغيرة، واستبدال الراء الخفيفة بهذه الراء القوية قد يغيّر معنى الكلمة تمامًا."
+  },
+  {
+    "id": "ze", "order": 13, "letter": "ز", "name": "ze",
+    "forms": { "isolated": "ز", "initial": null, "medial": null, "final": "ـز" },
+    "pronunciation": "صوت الزاي، كما في العربية.",
+    "ipa": "/z/", "arabicEquivalent": "ز",
+    "similarLetters": ["ر", "ڕ", "ژ"],
+    "examples": [
+      { "kurdish": "زستان", "english": "winter", "arabic": "شتاء", "pronunciation": "zistan" },
+      { "kurdish": "زانکۆ", "english": "university", "arabic": "جامعة", "pronunciation": "zanko" }
+    ],
+    "writingNotes": "نقطة واحدة فوق شكل حرف ر تحوّله إلى ز."
+  },
+  {
+    "id": "je", "order": 14, "letter": "ژ", "name": "je",
+    "forms": { "isolated": "ژ", "initial": null, "medial": null, "final": "ـژ" },
+    "pronunciation": "صوت لا وجود له في العربية الفصحى، أقرب إلى صوت الجيم الفرنسية أو الصوت الذي في الكلمة الإنجليزية \"measure\".",
+    "ipa": "/ʒ/", "arabicEquivalent": "غير موجود في العربية الفصحى — إضافة كردية/فارسية",
+    "similarLetters": ["ر", "ڕ", "ز"],
+    "examples": [
+      { "kurdish": "ژیان", "english": "life", "arabic": "حياة", "pronunciation": "jiyan" },
+      { "kurdish": "ژوور", "english": "room", "arabic": "غرفة", "pronunciation": "jûr" }
+    ],
+    "writingNotes": "ثلاث نقاط فوق شكل حرف ز، ولا تتصل بالحرف الذي يليها."
+  },
+  {
+    "id": "sin", "order": 15, "letter": "س", "name": "sîn",
+    "forms": { "isolated": "س", "initial": "سـ", "medial": "ـسـ", "final": "ـس" },
+    "pronunciation": "صوت السين، كما في العربية.",
+    "ipa": "/s/", "arabicEquivalent": "س",
+    "similarLetters": ["ش"],
+    "examples": [
+      { "kurdish": "سەگ", "english": "dog", "arabic": "كلب", "pronunciation": "seg" },
+      { "kurdish": "سلاو", "english": "hello", "arabic": "مرحبا", "pronunciation": "silaw" }
+    ],
+    "writingNotes": "تُكتب بثلاثة أسنان صغيرة في الشكلين الأول والوسطي، وحرف ش هو الشكل نفسه مع ثلاث نقاط فوقه."
+  },
+  {
+    "id": "shin", "order": 16, "letter": "ش", "name": "şîn",
+    "forms": { "isolated": "ش", "initial": "شـ", "medial": "ـشـ", "final": "ـش" },
+    "pronunciation": "صوت الشين، كما في العربية.",
+    "ipa": "/ʃ/", "arabicEquivalent": "ش",
+    "similarLetters": ["س"],
+    "examples": [
+      { "kurdish": "شەو", "english": "night", "arabic": "ليل", "pronunciation": "şew" },
+      { "kurdish": "شار", "english": "city", "arabic": "مدينة", "pronunciation": "şar" }
+    ],
+    "writingNotes": "مطابق لحرف س مع إضافة ثلاث نقاط فوقه."
+  },
+  {
+    "id": "eyn", "order": 17, "letter": "ع", "name": "eyn",
+    "forms": { "isolated": "ع", "initial": "عـ", "medial": "ـعـ", "final": "ـع" },
+    "pronunciation": "صوت العين العربية نفسه، ويظهر غالبًا في الكلمات المستعارة من العربية.",
+    "ipa": "/ʕ/", "arabicEquivalent": "ع",
+    "similarLetters": ["غ", "ئ"],
+    "examples": [
+      { "kurdish": "عیلم", "english": "knowledge / science", "arabic": "علم", "pronunciation": "ilm" },
+      { "kurdish": "عەرەب", "english": "Arab", "arabic": "عربي", "pronunciation": "ereb" }
+    ],
+    "writingNotes": "يظهر بشكل أساسي في الكلمات المقترضة من العربية، ونادرًا ما يُستخدم في الكلمات الكردية الأصيلة."
+  },
+  {
+    "id": "xeyn", "order": 18, "letter": "غ", "name": "xeyn",
+    "forms": { "isolated": "غ", "initial": "غـ", "medial": "ـغـ", "final": "ـغ" },
+    "pronunciation": "صوت الغين، كما في العربية تمامًا.",
+    "ipa": "/ɣ/", "arabicEquivalent": "غ",
+    "similarLetters": ["ع"],
+    "examples": [
+      { "kurdish": "غەریب", "english": "stranger", "arabic": "غريب", "pronunciation": "xerîb" },
+      { "kurdish": "بەغدا", "english": "Baghdad", "arabic": "بغداد", "pronunciation": "beẍda" }
+    ],
+    "writingNotes": "نفس شكل حرف ع الأساسي مع إضافة نقطة فوقه."
+  },
+  {
+    "id": "fe", "order": 19, "letter": "ف", "name": "fe",
+    "forms": { "isolated": "ف", "initial": "فـ", "medial": "ـفـ", "final": "ـف" },
+    "pronunciation": "صوت الفاء، كما في العربية.",
+    "ipa": "/f/", "arabicEquivalent": "ف",
+    "similarLetters": ["ڤ", "ق"],
+    "examples": [
+      { "kurdish": "فیلم", "english": "film", "arabic": "فيلم", "pronunciation": "film" },
+      { "kurdish": "فرۆشتن", "english": "to sell", "arabic": "بيع", "pronunciation": "firoştin" }
+    ],
+    "writingNotes": "نقطة واحدة فوقه، ويقابله حرف ڤ الذي يحمل نقطة واحدة أيضًا لكن على شكل سن مختلف."
+  },
+  {
+    "id": "ve", "order": 20, "letter": "ڤ", "name": "ve",
+    "forms": { "isolated": "ڤ", "initial": "ڤـ", "medial": "ـڤـ", "final": "ـڤ" },
+    "pronunciation": "صوت لا وجود له في العربية الفصحى، وهو صوت الـv كما في الكلمات الأجنبية، يُستخدم أساسًا في الكلمات الدخيلة.",
+    "ipa": "/v/", "arabicEquivalent": "غير موجود في العربية — يُستخدم غالبًا في الكلمات الدخيلة",
+    "similarLetters": ["ف"],
+    "examples": [
+      { "kurdish": "ڤیزا", "english": "visa", "arabic": "تأشيرة", "pronunciation": "vîza" },
+      { "kurdish": "زانیاری تەکنەلۆژیا", "english": "information technology", "arabic": "تكنولوجيا المعلومات", "pronunciation": "zanyarî teknelojya" }
+    ],
+    "writingNotes": "يظهر غالبًا في الأسماء الأجنبية والكلمات الدخيلة الحديثة."
+  },
+  {
+    "id": "qaf", "order": 21, "letter": "ق", "name": "qaf",
+    "forms": { "isolated": "ق", "initial": "قـ", "medial": "ـقـ", "final": "ـق" },
+    "pronunciation": "صوت القاف، كما في العربية الفصحى، يُنطق من أقصى الحلق.",
+    "ipa": "/q/", "arabicEquivalent": "ق",
+    "similarLetters": ["ف", "ک"],
+    "examples": [
+      { "kurdish": "قوتابی", "english": "student", "arabic": "طالب", "pronunciation": "qutabî" },
+      { "kurdish": "قاپ", "english": "plate / dish", "arabic": "طبق", "pronunciation": "qap" }
+    ],
+    "writingNotes": "نقطتان فوقه في الشكلين الأول والوسطي، ومخرجه أعمق في الحلق من حرف ک."
+  },
+  {
+    "id": "kaf", "order": 22, "letter": "ک", "name": "kaf",
+    "forms": { "isolated": "ک", "initial": "کـ", "medial": "ـکـ", "final": "ـک" },
+    "pronunciation": "صوت الكاف، كما في العربية.",
+    "ipa": "/k/", "arabicEquivalent": "ك",
+    "similarLetters": ["گ", "ق"],
+    "examples": [
+      { "kurdish": "کتێب", "english": "book", "arabic": "كتاب", "pronunciation": "kitêb" },
+      { "kurdish": "کچ", "english": "girl", "arabic": "فتاة", "pronunciation": "kiç" }
+    ],
+    "writingNotes": "يُكتب بشكل مستقيم الظهر دون الرأس المنحني الصاعد الذي يميّز كاف العربية."
+  },
+  {
+    "id": "gaf", "order": 23, "letter": "گ", "name": "gaf",
+    "forms": { "isolated": "گ", "initial": "گـ", "medial": "ـگـ", "final": "ـگ" },
+    "pronunciation": "صوت لا وجود له في العربية الفصحى، وهو صوت الجيم القاهرية أو الـg الإنجليزية الصلبة كما في \"go\".",
+    "ipa": "/g/", "arabicEquivalent": "غير موجود في العربية — يشترك في شكله الأساسي مع ک، مع شرطة إضافية",
+    "similarLetters": ["ک"],
+    "examples": [
+      { "kurdish": "گوڵ", "english": "flower", "arabic": "زهرة", "pronunciation": "guł" },
+      { "kurdish": "گەورە", "english": "big", "arabic": "كبير", "pronunciation": "gewre" }
+    ],
+    "writingNotes": "إضافة كردية/فارسية، وهو حرف شائع جدًا في الكلمات اليومية."
+  },
+  {
+    "id": "lam", "order": 24, "letter": "ل", "name": "lam",
+    "forms": { "isolated": "ل", "initial": "لـ", "medial": "ـلـ", "final": "ـل" },
+    "pronunciation": "صوت اللام الخفيفة، كما في العربية.",
+    "ipa": "/l/", "arabicEquivalent": "ل",
+    "similarLetters": ["ڵ"],
+    "examples": [
+      { "kurdish": "لێو", "english": "lip", "arabic": "شفة", "pronunciation": "lêw" },
+      { "kurdish": "لق", "english": "branch", "arabic": "غصن", "pronunciation": "leq" }
+    ],
+    "writingNotes": "يقابلها حرف ڵ الأثقل، وتبديل أحدهما بالآخر قد يغيّر معنى الكلمة تمامًا."
+  },
+  {
+    "id": "lam2", "order": 25, "letter": "ڵ", "name": "łł (heavy l)",
+    "forms": { "isolated": "ڵ", "initial": "ڵـ", "medial": "ـڵـ", "final": "ـڵ" },
+    "pronunciation": "لام أثقل وأغلظ تُنطق من مؤخرة الفم أكثر من اللام العادية، أقرب إلى اللام المفخمة التي ينطقها بعض القراء في لفظ الجلالة.",
+    "ipa": "/ɫ/", "arabicEquivalent": "غير موجود في العربية — حرف كردي خاص مبني على ل",
+    "similarLetters": ["ل"],
+    "examples": [
+      { "kurdish": "دڵ", "english": "heart", "arabic": "قلب", "pronunciation": "dił" },
+      { "kurdish": "ماڵ", "english": "home", "arabic": "بيت", "pronunciation": "mał" }
+    ],
+    "writingNotes": "اختيار اللام الخطأ (ل بدلًا من ڵ أو العكس) قد يغيّر معنى الكلمة كليًا."
+  },
+  {
+    "id": "mim", "order": 26, "letter": "م", "name": "mîm",
+    "forms": { "isolated": "م", "initial": "مـ", "medial": "ـمـ", "final": "ـم" },
+    "pronunciation": "صوت الميم، كما في العربية.",
+    "ipa": "/m/", "arabicEquivalent": "م",
+    "similarLetters": ["ن"],
+    "examples": [
+      { "kurdish": "مامۆستا", "english": "teacher", "arabic": "معلم", "pronunciation": "mamosta" },
+      { "kurdish": "مانگ", "english": "moon / month", "arabic": "قمر", "pronunciation": "mang" }
+    ],
+    "writingNotes": "شكل دائري الحلقة في جميع مواضع الكلمة."
+  },
+  {
+    "id": "nun", "order": 27, "letter": "ن", "name": "nûn",
+    "forms": { "isolated": "ن", "initial": "نـ", "medial": "ـنـ", "final": "ـن" },
+    "pronunciation": "صوت النون، كما في العربية.",
+    "ipa": "/n/", "arabicEquivalent": "ن",
+    "similarLetters": ["ب", "ت", "م"],
+    "examples": [
+      { "kurdish": "ناو", "english": "name", "arabic": "اسم", "pronunciation": "naw" },
+      { "kurdish": "نان", "english": "bread", "arabic": "خبز", "pronunciation": "nan" }
+    ],
+    "writingNotes": "نقطة واحدة فوق حوض أعمق من حوض حرف ب في الموضع الأخير."
+  },
+  {
+    "id": "waw", "order": 28, "letter": "و", "name": "waw",
+    "forms": { "isolated": "و", "initial": null, "medial": null, "final": "ـو" },
+    "pronunciation": "صوت الواو الساكنة كما في العربية، أو حركة قصيرة تشبه الضمة، بحسب موضعها في الكلمة.",
+    "ipa": "/w/, /u/", "arabicEquivalent": "و",
+    "similarLetters": ["وو", "ۆ"],
+    "examples": [
+      { "kurdish": "وشە", "english": "word", "arabic": "كلمة", "pronunciation": "wişe" },
+      { "kurdish": "کوردی", "english": "Kurdish", "arabic": "كردي", "pronunciation": "kurdî" }
+    ],
+    "writingNotes": "لا تتصل بالحرف الذي يليها، وتُكرَّر (وو) للدلالة على صوت \"أو\" الطويل."
+  },
+  {
+    "id": "wawlong", "order": 29, "letter": "وو", "name": "long û",
+    "forms": { "isolated": "وو", "initial": null, "medial": null, "final": "ـوو" },
+    "pronunciation": "صوت \"أو\" طويل ممدود، كصوت الواو الممدودة في كلمة \"نور\".",
+    "ipa": "/uː/", "arabicEquivalent": "غير موجود في العربية — يُكتب كواو مكرّرة (وو)",
+    "similarLetters": ["و", "ۆ"],
+    "examples": [
+      { "kurdish": "دوور", "english": "far", "arabic": "بعيد", "pronunciation": "dûr" },
+      { "kurdish": "خوول", "english": "class / round", "arabic": "فصل", "pronunciation": "xûl" }
+    ],
+    "writingNotes": "تُعامل كحرف مستقل في مناهج تعليم الكردية رغم أنها مكوَّنة من واوين متتاليتين."
+  },
+  {
+    "id": "o", "order": 30, "letter": "ۆ", "name": "o",
+    "forms": { "isolated": "ۆ", "initial": null, "medial": null, "final": "ـۆ" },
+    "pronunciation": "صوت \"أو\" قصير، لا وجود له في العربية الفصحى، أقرب لصوت الـo الإنجليزية في \"go\".",
+    "ipa": "/o/", "arabicEquivalent": "غير موجود في العربية — حرف كردي خاص مبني على و",
+    "similarLetters": ["و", "وو"],
+    "examples": [
+      { "kurdish": "زۆر", "english": "very / much", "arabic": "كثير", "pronunciation": "zor" },
+      { "kurdish": "رۆژ", "english": "day", "arabic": "يوم", "pronunciation": "roj" }
+    ],
+    "writingNotes": "توضع علامة صغيرة أشبه بالهمزة فوق الواو للدلالة على حركة الـo."
+  },
+  {
+    "id": "he1", "order": 31, "letter": "ه", "name": "he (vowel e)",
+    "forms": { "isolated": "ه", "initial": "هـ", "medial": "ـهـ", "final": "ـه" },
+    "pronunciation": "حركة تشبه الفتحة القصيرة، تُستخدم كحرف علة غالبًا في نهاية الكلمة، وتقابل صوت الـe في الكلمة الإنجليزية \"bed\".",
+    "ipa": "/e/", "arabicEquivalent": "ه (تُستخدم للحرف الساكن في العربية، وتُستخدم للحركة الصوتية في الكردية)",
+    "similarLetters": ["ھ"],
+    "examples": [
+      { "kurdish": "نامه", "english": "letter (mail)", "arabic": "رسالة", "pronunciation": "name" },
+      { "kurdish": "خانه", "english": "house / unit", "arabic": "منزل", "pronunciation": "xane" }
+    ],
+    "writingNotes": "يسهل الخلط بينه وبين الحرف الصامت ھ، لكن هذا الشكل يدل غالبًا على حركة /e/ وعادة ما يأتي في نهاية الكلمة."
+  },
+  {
+    "id": "he2", "order": 32, "letter": "ھ", "name": "he (consonant h)",
+    "forms": { "isolated": "ھ", "initial": "ھـ", "medial": "ـھـ", "final": "ـھ" },
+    "pronunciation": "صوت الهاء، كما في العربية.",
+    "ipa": "/h/", "arabicEquivalent": "ه",
+    "similarLetters": ["ه"],
+    "examples": [
+      { "kurdish": "ھەموو", "english": "all / every", "arabic": "كل", "pronunciation": "hemû" },
+      { "kurdish": "ھات", "english": "he/she came", "arabic": "جاء", "pronunciation": "hat" }
+    ],
+    "writingNotes": "يُستخدم في بداية الكلمة أو وسطها للدلالة على صوت الهاء الصامت الحقيقي، بخلاف ه الذي يدل على حركة."
+  },
+  {
+    "id": "ye", "order": 33, "letter": "ی", "name": "ye",
+    "forms": { "isolated": "ی", "initial": "یـ", "medial": "ـیـ", "final": "ـی" },
+    "pronunciation": "صوت ياء مدّية طويلة كصوت الياء في \"سعيد\"، أو صوت الياء الصامتة (كصوت الـy) بحسب موضعها في الكلمة.",
+    "ipa": "/iː/, /j/", "arabicEquivalent": "ي",
+    "similarLetters": ["ێ"],
+    "examples": [
+      { "kurdish": "یاری", "english": "game / play", "arabic": "لعبة", "pronunciation": "yarî" },
+      { "kurdish": "کوردستانی", "english": "Kurdistani", "arabic": "كردستاني", "pronunciation": "kurdistanî" }
+    ],
+    "writingNotes": "تُكتب بلا نقطتين تحتها في شكليها المنفرد والأخير بالكردية، بخلاف ياء العربية."
+  },
+  {
+    "id": "e2", "order": 34, "letter": "ێ", "name": "ê",
+    "forms": { "isolated": "ێ", "initial": "ێـ", "medial": "ـێـ", "final": "ـێ" },
+    "pronunciation": "صوت \"يه\" ممدود، أقرب لصوت الـé الفرنسية أو صوت الـe في الكلمة الإنجليزية \"they\".",
+    "ipa": "/eː/", "arabicEquivalent": "غير موجود في العربية — حرف كردي خاص مبني على ی",
+    "similarLetters": ["ی"],
+    "examples": [
+      { "kurdish": "دێ", "english": "village", "arabic": "قرية", "pronunciation": "dê" },
+      { "kurdish": "کچێک", "english": "a girl", "arabic": "فتاة", "pronunciation": "kiçêk" }
+    ],
+    "writingNotes": "يتميّز بنقطتين تحت شكل حرف ی لتمييزه عن صوت الياء الممدودة الطويلة."
+  }
+]

@@ -1,0 +1,105 @@
+#vocab-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.vocab-row {
+  padding: var(--space-3) var(--space-4);
+  border-inline-start: 3px solid transparent;
+  transition: border-color var(--duration-base) var(--ease-out), background-color var(--duration-base) var(--ease-out);
+}
+
+.vocab-row:hover {
+  border-inline-start-color: var(--accent);
+  background: var(--bg-subtle);
+}
+
+.vocab-word {
+  transition: color var(--duration-fast) var(--ease-out);
+}
+
+.vocab-row:hover .vocab-word {
+  color: var(--accent);
+}
+
+.vocab-row-main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.vocab-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.vocab-headline {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.vocab-word {
+  font-size: var(--text-lg);
+}
+
+.vocab-translit {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+.vocab-translations {
+  display: flex;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.vocab-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  flex-shrink: 0;
+}
+
+.expand-btn svg {
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.expand-btn.is-rotated svg {
+  transform: rotate(90deg);
+}
+
+.vocab-example[hidden] {
+  display: none;
+}
+
+.vocab-example {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-block: var(--space-3) var(--space-1);
+  margin-inline-start: 3.25rem;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+  animation: slide-up var(--duration-base) var(--ease-out);
+}
+
+@media (max-width: 640px) {
+  .vocab-row-main {
+    flex-wrap: wrap;
+  }
+
+  .vocab-translations {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .vocab-example {
+    margin-inline-start: 0;
+  }
+}

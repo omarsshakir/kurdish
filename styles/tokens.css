@@ -1,0 +1,235 @@
+:root {
+  /* ---------- Type ---------- */
+  --font-ui: "Vazirmatn", "Segoe UI", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-kurdish: "Vazirmatn", "Noto Naskh Arabic", "Segoe UI", sans-serif;
+
+  --text-2xs: 0.75rem;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+  --text-5xl: 3.75rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.65;
+
+  --tracking-tight: -0.02em;
+  --tracking-tighter: -0.03em;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ---------- Radius ---------- */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1.125rem;
+  --radius-xl: 1.5rem;
+  --radius-2xl: 1.75rem;
+  --radius-full: 999px;
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-instant: 100ms;
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --duration-slower: 600ms;
+
+  /* ---------- Layout ---------- */
+  --nav-height: 3.75rem;
+  --content-max: 72rem;
+
+  /* ---------- Color: light (default) ---------- */
+  --bg: #fbfbfd;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f3f3f6;
+  --bg-sunken: #ebebf0;
+  --border: #e6e6ec;
+  --border-strong: #d7d7e0;
+  --text-primary: #131316;
+  --text-secondary: #5c5c68;
+  --text-tertiary: #6f6f7c;
+
+  --brand: #5546e0;
+  --accent: #5546e0;
+  --accent-hover: color-mix(in srgb, var(--accent) 85%, black);
+  --accent-text: #ffffff;
+  --accent-subtle: color-mix(in srgb, var(--accent) 10%, white);
+
+  /* Named section tints — always resolvable regardless of the current
+     [data-section], so the home page can show every section's color at once. */
+  --tint-alphabet: #6d5ef0;
+  --tint-vocabulary: #0a7d5f;
+  --tint-grammar: #9c5f12;
+  --tint-numbers: #1f5fb8;
+  --tint-listening: #bf3d6e;
+
+  --success: #0f8a52;
+  --success-subtle: color-mix(in srgb, var(--success) 12%, white);
+  --danger: #c23b2b;
+  --danger-subtle: color-mix(in srgb, var(--danger) 10%, white);
+
+  --shadow-sm: 0 1px 1px rgba(20, 20, 30, 0.04), 0 1px 2px rgba(20, 20, 30, 0.05);
+  --shadow-md: 0 2px 6px rgba(20, 20, 30, 0.05), 0 8px 24px rgba(20, 20, 30, 0.07);
+  --shadow-lg: 0 4px 12px rgba(20, 20, 30, 0.06), 0 24px 48px rgba(20, 20, 30, 0.12);
+  --shadow-glow: 0 8px 28px color-mix(in srgb, var(--accent) 30%, transparent);
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent);
+  --scrim: rgba(18, 18, 24, 0.45);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #08090c;
+    --bg-elevated: #131418;
+    --bg-subtle: #0e0f13;
+    --bg-sunken: #050506;
+    --border: #202127;
+    --border-strong: #2c2d34;
+    --text-primary: #f5f5f7;
+    --text-secondary: #a8a8b3;
+    --text-tertiary: #8f8f9b;
+
+    --brand: #9b8cff;
+    --accent: #9b8cff;
+    --accent-hover: color-mix(in srgb, var(--accent) 88%, white);
+    --accent-text: #15131f;
+    --accent-subtle: color-mix(in srgb, var(--accent) 16%, transparent);
+
+    --tint-alphabet: #a998ff;
+    --tint-vocabulary: #3ecdb0;
+    --tint-grammar: #f0ab4c;
+    --tint-numbers: #6ea8f5;
+    --tint-listening: #ef7fac;
+
+    --success: #46d18a;
+    --success-subtle: color-mix(in srgb, var(--success) 14%, transparent);
+    --danger: #e97362;
+    --danger-subtle: color-mix(in srgb, var(--danger) 14%, transparent);
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.35), 0 32px 64px rgba(0, 0, 0, 0.45);
+    --shadow-glow: 0 8px 28px color-mix(in srgb, var(--accent) 25%, transparent);
+    --focus-ring: 0 0 0 3px color-mix(in srgb, var(--accent) 40%, transparent);
+    --scrim: rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Explicit toggle wins over system preference in either direction */
+:root[data-theme="light"] {
+  --bg: #fbfbfd;
+  --bg-elevated: #ffffff;
+  --bg-subtle: #f3f3f6;
+  --bg-sunken: #ebebf0;
+  --border: #e6e6ec;
+  --border-strong: #d7d7e0;
+  --text-primary: #131316;
+  --text-secondary: #5c5c68;
+  --text-tertiary: #6f6f7c;
+
+  --brand: #5546e0;
+  --accent: #5546e0;
+  --accent-hover: color-mix(in srgb, var(--accent) 85%, black);
+  --accent-text: #ffffff;
+  --accent-subtle: color-mix(in srgb, var(--accent) 10%, white);
+
+  --tint-alphabet: #6d5ef0;
+  --tint-vocabulary: #0a7d5f;
+  --tint-grammar: #9c5f12;
+  --tint-numbers: #1f5fb8;
+  --tint-listening: #bf3d6e;
+
+  --success: #0f8a52;
+  --success-subtle: color-mix(in srgb, var(--success) 12%, white);
+  --danger: #c23b2b;
+  --danger-subtle: color-mix(in srgb, var(--danger) 10%, white);
+
+  --shadow-sm: 0 1px 1px rgba(20, 20, 30, 0.04), 0 1px 2px rgba(20, 20, 30, 0.05);
+  --shadow-md: 0 2px 6px rgba(20, 20, 30, 0.05), 0 8px 24px rgba(20, 20, 30, 0.07);
+  --shadow-lg: 0 4px 12px rgba(20, 20, 30, 0.06), 0 24px 48px rgba(20, 20, 30, 0.12);
+  --shadow-glow: 0 8px 28px color-mix(in srgb, var(--accent) 30%, transparent);
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent);
+  --scrim: rgba(18, 18, 24, 0.45);
+}
+
+:root[data-theme="dark"] {
+  --bg: #08090c;
+  --bg-elevated: #131418;
+  --bg-subtle: #0e0f13;
+  --bg-sunken: #050506;
+  --border: #202127;
+  --border-strong: #2c2d34;
+  --text-primary: #f5f5f7;
+  --text-secondary: #a8a8b3;
+  --text-tertiary: #8f8f9b;
+
+  --brand: #9b8cff;
+  --accent: #9b8cff;
+  --accent-hover: color-mix(in srgb, var(--accent) 88%, white);
+  --accent-text: #15131f;
+  --accent-subtle: color-mix(in srgb, var(--accent) 16%, transparent);
+
+  --tint-alphabet: #a998ff;
+  --tint-vocabulary: #3ecdb0;
+  --tint-grammar: #f0ab4c;
+  --tint-numbers: #6ea8f5;
+  --tint-listening: #ef7fac;
+
+  --success: #46d18a;
+  --success-subtle: color-mix(in srgb, var(--success) 14%, transparent);
+  --danger: #e97362;
+  --danger-subtle: color-mix(in srgb, var(--danger) 14%, transparent);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.35), 0 32px 64px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 8px 28px color-mix(in srgb, var(--accent) 25%, transparent);
+  --focus-ring: 0 0 0 3px color-mix(in srgb, var(--accent) 40%, transparent);
+  --scrim: rgba(0, 0, 0, 0.6);
+}
+
+/* ---------- Per-section accent identity ----------
+   Every component reads color only from --accent/--accent-hover/--accent-subtle,
+   so overriding just --accent per [data-section] (set on <html> by the router)
+   is enough to give each section its own personality with zero duplicated
+   component CSS. --accent-hover/--accent-subtle/--focus-ring/--shadow-glow are
+   all derived from --accent via color-mix(), so they follow along automatically.
+   Each override points at the matching --tint-* (already theme-aware, defined
+   above), so no hex value is duplicated here. The plain [data-section] rule
+   covers both system-light and system-dark (var() resolves per current theme
+   context on its own); the two :root[data-theme] combos only matter because an
+   *explicit* theme choice has higher specificity than a bare [data-section]. */
+
+[data-section="alphabet"] { --accent: var(--tint-alphabet); }
+[data-section="vocabulary"] { --accent: var(--tint-vocabulary); }
+[data-section="grammar"] { --accent: var(--tint-grammar); }
+[data-section="numbers"] { --accent: var(--tint-numbers); }
+[data-section="listening"] { --accent: var(--tint-listening); }
+
+:root[data-theme="light"][data-section="alphabet"],
+:root[data-theme="dark"][data-section="alphabet"] { --accent: var(--tint-alphabet); }
+:root[data-theme="light"][data-section="vocabulary"],
+:root[data-theme="dark"][data-section="vocabulary"] { --accent: var(--tint-vocabulary); }
+:root[data-theme="light"][data-section="grammar"],
+:root[data-theme="dark"][data-section="grammar"] { --accent: var(--tint-grammar); }
+:root[data-theme="light"][data-section="numbers"],
+:root[data-theme="dark"][data-section="numbers"] { --accent: var(--tint-numbers); }
+:root[data-theme="light"][data-section="listening"],
+:root[data-theme="dark"][data-section="listening"] { --accent: var(--tint-listening); }

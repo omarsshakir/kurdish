@@ -1,0 +1,4 @@
+name = "kurdish-tts-proxy"
+main = "tts-proxy.js"
+compatibility_date = "2026-07-11"
+account_id = "568354e29b0a87a399289615e6836327"

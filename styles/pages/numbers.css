@@ -1,0 +1,90 @@
+.number-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-4) var(--space-2);
+  text-align: center;
+  width: 100%;
+  transition: transform var(--duration-base) var(--ease-spring);
+}
+
+.number-card:hover {
+  transform: translateY(-3px);
+}
+
+.number-digit {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--accent);
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.number-digit.is-long {
+  font-size: var(--text-xs);
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.number-word {
+  font-size: var(--text-md);
+}
+
+.number-translit {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+}
+
+/* ---------- Memory game ---------- */
+.memory-sequence {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  padding: var(--space-8) 0;
+}
+
+.memory-chip {
+  display: grid;
+  place-items: center;
+  min-width: 4rem;
+  height: 4rem;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--accent-subtle);
+  color: var(--accent);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  animation: pop-in var(--duration-base) var(--ease-spring) both;
+}
+
+#memory-countdown {
+  text-align: center;
+}
+
+/* ---------- Timed quiz ---------- */
+.timer-bar-track {
+  height: 0.375rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-sunken);
+  overflow: hidden;
+}
+
+.timer-bar-fill {
+  height: 100%;
+  background: var(--accent);
+  transition: width 1s linear;
+}
+
+.timer-bar-fill.is-low {
+  background: var(--danger);
+}
+
+#timer-label {
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-4);
+}

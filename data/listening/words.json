@@ -1,0 +1,125 @@
+[
+  {
+    "id": "listen-word-001",
+    "type": "word",
+    "title": "كلمة 'الماء'",
+    "audioText": "ئاو",
+    "transcript": "ئاو",
+    "translation": "الماء",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الكلمة؟",
+      "options": [
+        { "id": "a", "label": "الماء" },
+        { "id": "b", "label": "الخبز" },
+        { "id": "c", "label": "النار" },
+        { "id": "d", "label": "الحليب" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "ئاو تعني 'الماء' بالكردية السورانية."
+    }
+  },
+  {
+    "id": "listen-word-002",
+    "type": "word",
+    "title": "كلمة 'شكراً'",
+    "audioText": "سوپاس",
+    "transcript": "سوپاس",
+    "translation": "شكراً",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "اكتب الكلمة الكردية التي سمعتها.",
+      "acceptableAnswers": ["سوپاس"],
+      "explanation": "سوپاس هي الطريقة الشائعة لقول 'شكراً' بالكردية السورانية.",
+      "placeholder": "اكتب بالكردية..."
+    }
+  },
+  {
+    "id": "listen-word-003",
+    "type": "word",
+    "title": "كلمة 'البيت'",
+    "audioText": "ماڵ",
+    "transcript": "ماڵ",
+    "translation": "البيت",
+    "task": null
+  },
+  {
+    "id": "listen-word-004",
+    "type": "word",
+    "title": "كلمة 'جيد / حسناً'",
+    "audioText": "باشە",
+    "transcript": "باشە",
+    "translation": "جيد / حسناً",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الكلمة؟",
+      "options": [
+        { "id": "a", "label": "حسناً / جيد" },
+        { "id": "b", "label": "سيء" },
+        { "id": "c", "label": "كبير" },
+        { "id": "d", "label": "صغير" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "تُستخدم باشە بمعنى 'جيد' أو 'حسناً/تمام'."
+    }
+  },
+  {
+    "id": "listen-word-005",
+    "type": "word",
+    "title": "كلمة 'كتاب'",
+    "audioText": "کتێب",
+    "transcript": "کتێب",
+    "translation": "كتاب",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "اكتب الكلمة الكردية التي سمعتها.",
+      "acceptableAnswers": ["کتێب"],
+      "explanation": "کتێب تعني 'كتاب' بالكردية السورانية.",
+      "placeholder": "اكتب بالكردية..."
+    }
+  },
+  {
+    "id": "listen-word-006",
+    "type": "word",
+    "title": "كلمة 'الأخ'",
+    "audioText": "برا",
+    "transcript": "برا",
+    "translation": "الأخ",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الكلمة؟",
+      "options": [
+        { "id": "a", "label": "الأخ" },
+        { "id": "b", "label": "الأخت" },
+        { "id": "c", "label": "الأب" },
+        { "id": "d", "label": "الصديق" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "برا تعني 'الأخ' بالكردية السورانية."
+    }
+  },
+  {
+    "id": "listen-word-007",
+    "type": "word",
+    "title": "كلمة 'اليوم'",
+    "audioText": "ڕۆژ",
+    "transcript": "ڕۆژ",
+    "translation": "يوم",
+    "task": null
+  },
+  {
+    "id": "listen-word-008",
+    "type": "word",
+    "title": "عبارة 'صباح الخير'",
+    "audioText": "بەیانی باش",
+    "transcript": "بەیانی باش",
+    "translation": "صباح الخير",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "اكتب العبارة الكردية التي سمعتها.",
+      "acceptableAnswers": ["بەیانی باش"],
+      "explanation": "بەیانی باش هي التحية الشائعة لقول 'صباح الخير'.",
+      "placeholder": "اكتب بالكردية..."
+    }
+  }
+]

@@ -1,0 +1,248 @@
+[
+  {
+    "id": "listen-sentence-001",
+    "type": "sentence",
+    "title": "جملة عن الذهاب إلى المدرسة",
+    "audioText": "من دەچمە قوتابخانە.",
+    "transcript": "من دەچمە قوتابخانە.",
+    "translation": "أنا ذاهب إلى المدرسة.",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "ترجم الجملة التي سمعتها إلى العربية.",
+      "acceptableAnswers": ["أنا ذاهب إلى المدرسة", "أنا ذاهبة إلى المدرسة", "أذهب إلى المدرسة"],
+      "explanation": "دەچمە تعني 'أنا ذاهب إلى'، وقوتابخانە تعني 'المدرسة'.",
+      "placeholder": "اكتب الترجمة بالعربية..."
+    }
+  },
+  {
+    "id": "listen-sentence-002",
+    "type": "sentence",
+    "title": "جملة عن الطقس",
+    "audioText": "ئەمڕۆ ھەوا زۆر خۆشە.",
+    "transcript": "ئەمڕۆ ھەوا زۆر خۆشە.",
+    "translation": "الطقس اليوم جميل جداً.",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الجملة؟",
+      "options": [
+        { "id": "a", "label": "الطقس اليوم جميل جداً." },
+        { "id": "b", "label": "الطقس اليوم بارد جداً." },
+        { "id": "c", "label": "اليوم تمطر." },
+        { "id": "d", "label": "اليوم عطلة." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "ھەوا خۆشە تعني 'الطقس جميل'؛ وزۆر تضيف معنى 'جداً'."
+    }
+  },
+  {
+    "id": "listen-sentence-003",
+    "type": "sentence",
+    "title": "جملة عن عمل الأم",
+    "audioText": "دایکم لە خواردنگە کاردەکات.",
+    "transcript": "دایکم لە خواردنگە کاردەکات.",
+    "translation": "أمي تعمل في مطعم.",
+    "task": null
+  },
+  {
+    "id": "listen-sentence-004",
+    "type": "sentence",
+    "title": "جملة تطلب إغلاق الباب",
+    "audioText": "تکایە دەرگاکە داخە.",
+    "transcript": "تکایە دەرگاکە داخە.",
+    "translation": "من فضلك أغلق الباب.",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "ترجم الجملة التي سمعتها إلى العربية.",
+      "acceptableAnswers": ["من فضلك أغلق الباب", "أغلق الباب من فضلك"],
+      "explanation": "تکایە تعني 'من فضلك'، ودەرگاکە تعني 'الباب'، وداخە هي صيغة الأمر 'أغلق'.",
+      "placeholder": "اكتب الترجمة بالعربية..."
+    }
+  },
+  {
+    "id": "listen-sentence-005",
+    "type": "sentence",
+    "title": "جملة عن امتلاك كتاب جديد",
+    "audioText": "ئەو کتێبێکی نوێی هەیە.",
+    "transcript": "ئەو کتێبێکی نوێی هەیە.",
+    "translation": "لديه كتاب جديد.",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الجملة؟",
+      "options": [
+        { "id": "a", "label": "لديه كتاب جديد." },
+        { "id": "b", "label": "لقد فقد كتابه." },
+        { "id": "c", "label": "لقد اشترى سيارة." },
+        { "id": "d", "label": "إنه يقرأ جريدة." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "کتێبێکی نوێی هەیە تعني 'لديه كتاب جديد'."
+    }
+  },
+  {
+    "id": "listen-sentence-006",
+    "type": "sentence",
+    "title": "سؤال عن العودة إلى البيت",
+    "audioText": "کەی دەگەڕێیتەوە بۆ ماڵەوە؟",
+    "transcript": "کەی دەگەڕێیتەوە بۆ ماڵەوە؟",
+    "translation": "متى ستعود إلى البيت؟",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "ترجم الجملة التي سمعتها إلى العربية.",
+      "acceptableAnswers": ["متى ستعود إلى البيت؟", "متى ستعود إلى المنزل؟", "متى ستعود إلى البيت"],
+      "explanation": "کەی تعني 'متى'، ودەگەڕێیتەوە بۆ ماڵەوە تعني 'أنت عائد إلى البيت'.",
+      "placeholder": "اكتب الترجمة بالعربية..."
+    }
+  },
+  {
+    "id": "listen-sentence-007",
+    "type": "sentence",
+    "title": "جملة عن دراسة الأخ",
+    "audioText": "برام لە زانکۆ دەخوێنێت.",
+    "transcript": "برام لە زانکۆ دەخوێنێت.",
+    "translation": "أخي يدرس في الجامعة.",
+    "task": null
+  },
+  {
+    "id": "listen-sentence-008",
+    "type": "sentence",
+    "title": "جملة عن الخروج لتناول الطعام",
+    "audioText": "ئەمشەو دەچینە شوێنێکی نوێ بۆ نانخواردن.",
+    "transcript": "ئەمشەو دەچینە شوێنێکی نوێ بۆ نانخواردن.",
+    "translation": "الليلة سنذهب إلى مكان جديد لتناول الطعام.",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الجملة؟",
+      "options": [
+        { "id": "a", "label": "الليلة سنذهب إلى مكان جديد لتناول الطعام." },
+        { "id": "b", "label": "غداً سننظف البيت." },
+        { "id": "c", "label": "أمس زرنا العائلة." },
+        { "id": "d", "label": "سنبقى في البيت الليلة." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "ئەمشەو تعني 'الليلة'، وشوێنێکی نوێ بۆ نانخواردن تعني 'مكان جديد لتناول الطعام'."
+    }
+  },
+  {
+    "id": "listen-sentence-009",
+    "type": "sentence",
+    "title": "جملة عن الذهاب إلى السوق",
+    "audioText": "من دەچمە بازاڕ.",
+    "transcript": "من دەچمە بازاڕ.",
+    "translation": "أنا ذاهب إلى السوق.",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "ترجم الجملة التي سمعتها إلى العربية.",
+      "acceptableAnswers": ["أنا ذاهب إلى السوق", "أنا ذاهبة إلى السوق", "أذهب إلى السوق"],
+      "explanation": "دەچمە تعني 'أنا ذاهب إلى'، وبازاڕ تعني 'السوق'.",
+      "placeholder": "اكتب الترجمة بالعربية..."
+    }
+  },
+  {
+    "id": "listen-sentence-010",
+    "type": "sentence",
+    "title": "جملة عن طقس بارد",
+    "audioText": "ئەمڕۆ ھەوا زۆر ساردە.",
+    "transcript": "ئەمڕۆ ھەوا زۆر ساردە.",
+    "translation": "الطقس اليوم بارد جداً.",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الجملة؟",
+      "options": [
+        { "id": "a", "label": "الطقس اليوم بارد جداً." },
+        { "id": "b", "label": "الطقس اليوم حار جداً." },
+        { "id": "c", "label": "اليوم مشمس." },
+        { "id": "d", "label": "اليوم عطلة." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "ساردە تعني 'بارد'؛ وزۆر تضيف معنى 'جداً'."
+    }
+  },
+  {
+    "id": "listen-sentence-011",
+    "type": "sentence",
+    "title": "جملة عن عمل الأب",
+    "audioText": "باوکم لە فڕۆکەخانە کاردەکات.",
+    "transcript": "باوکم لە فڕۆکەخانە کاردەکات.",
+    "translation": "أبي يعمل في المطار.",
+    "task": null
+  },
+  {
+    "id": "listen-sentence-012",
+    "type": "sentence",
+    "title": "جملة تطلب إغلاق النافذة",
+    "audioText": "تکایە پەنجەرەکە داخە.",
+    "transcript": "تکایە پەنجەرەکە داخە.",
+    "translation": "من فضلك أغلق النافذة.",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "ترجم الجملة التي سمعتها إلى العربية.",
+      "acceptableAnswers": ["من فضلك أغلق النافذة", "أغلق النافذة من فضلك"],
+      "explanation": "تکایە تعني 'من فضلك'، وپەنجەرەکە تعني 'النافذة'، وداخە هي صيغة الأمر 'أغلق'.",
+      "placeholder": "اكتب الترجمة بالعربية..."
+    }
+  },
+  {
+    "id": "listen-sentence-013",
+    "type": "sentence",
+    "title": "جملة عن امتلاك هاتف جديد",
+    "audioText": "ئەو تلفۆنێکی نوێی هەیە.",
+    "transcript": "ئەو تلفۆنێکی نوێی هەیە.",
+    "translation": "لديه هاتف جديد.",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الجملة؟",
+      "options": [
+        { "id": "a", "label": "لديه هاتف جديد." },
+        { "id": "b", "label": "لقد كسر هاتفه." },
+        { "id": "c", "label": "لقد اشترى حاسوباً." },
+        { "id": "d", "label": "إنه يتصل بصديقه." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "تلفۆنێکی نوێی هەیە تعني 'لديه هاتف جديد'."
+    }
+  },
+  {
+    "id": "listen-sentence-014",
+    "type": "sentence",
+    "title": "سؤال عن الذهاب إلى المدرسة",
+    "audioText": "کەی دەچیتە قوتابخانە؟",
+    "transcript": "کەی دەچیتە قوتابخانە؟",
+    "translation": "متى تذهب إلى المدرسة؟",
+    "task": {
+      "type": "textInputExercise",
+      "prompt": "ترجم الجملة التي سمعتها إلى العربية.",
+      "acceptableAnswers": ["متى تذهب إلى المدرسة؟", "متى ستذهب إلى المدرسة؟", "متى تذهب إلى المدرسة"],
+      "explanation": "کەی تعني 'متى'، ودەچیتە قوتابخانە تعني 'أنت ذاهب إلى المدرسة'.",
+      "placeholder": "اكتب الترجمة بالعربية..."
+    }
+  },
+  {
+    "id": "listen-sentence-015",
+    "type": "sentence",
+    "title": "جملة عن عمل الأخت",
+    "audioText": "خوشکم لە نەخۆشخانە کاردەکات.",
+    "transcript": "خوشکم لە نەخۆشخانە کاردەکات.",
+    "translation": "أختي تعمل في المستشفى.",
+    "task": null
+  },
+  {
+    "id": "listen-sentence-016",
+    "type": "sentence",
+    "title": "جملة عن الذهاب إلى الحديقة",
+    "audioText": "سبەی دەچینە باخچە بۆ یاریکردن.",
+    "transcript": "سبەی دەچینە باخچە بۆ یاریکردن.",
+    "translation": "غداً سنذهب إلى الحديقة للعب.",
+    "task": {
+      "type": "choiceExercise",
+      "prompt": "ما معنى هذه الجملة؟",
+      "options": [
+        { "id": "a", "label": "غداً سنذهب إلى الحديقة للعب." },
+        { "id": "b", "label": "أمس ذهبنا إلى المدرسة." },
+        { "id": "c", "label": "سنبقى في البيت غداً." },
+        { "id": "d", "label": "الحديقة مغلقة اليوم." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "سبەی تعني 'غداً'، ودەچینە باخچە بۆ یاریکردن تعني 'ذاهبون إلى الحديقة للعب'."
+    }
+  }
+]

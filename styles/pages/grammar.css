@@ -1,0 +1,41 @@
+.lesson-examples {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.lesson-example {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-md);
+}
+
+.lesson-example-text {
+  min-width: 0;
+}
+
+.lesson-example .kurdish {
+  font-size: var(--text-md);
+  color: var(--text-primary);
+}
+
+.exercise-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+}
+
+.exercise-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.exercise-index {
+  font-weight: 600;
+}
